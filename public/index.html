@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#233443" />
+  <title>Panel Académico</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Panel Académico, inicio">
+      <span class="brand-copy">
+        <span class="brand-eyebrow">Gestión institucional</span>
+        <h1>Panel Académico</h1>
+      </span>
+    </a>
+    <nav class="top-menu" aria-label="Secciones académicas">
+      <button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="tabsContainer">
+        <span id="menuLabel">Menú</span>
+        <span class="menu-chevron" aria-hidden="true"></span>
+      </button>
+      <div class="tabs" id="tabsContainer"></div>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div id="feedbackBox" class="feedback" role="status" aria-live="polite"></div>
+
+    <div class="toolbar">
+      <div class="search-field">
+        <label class="sr-only" for="searchInput">Buscar</label>
+        <input id="searchInput" type="search" placeholder="Buscar en la vista actual..." />
+      </div>
+      <div class="toolbar-actions">
+        <span id="countLabel" class="subtitle count-pill">0 registros</span>
+        <button id="addBtn" class="primary" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          Agregar
+        </button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <section id="recordList" class="record-list" aria-label="Expedientes"></section>
+  </div>
+
+  <div id="editorModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle" class="modal-title">Registro</h2>
+        <button id="closeModalBtn" class="close-btn" type="button" aria-label="Cerrar ventanilla">✕</button>
+      </div>
+      <form id="editorForm">
+        <div id="formFields" class="form-grid"></div>
+        <div class="modal-footer">
+          <button id="cancelModalBtn" type="button">Cancelar</button>
+          <button class="primary" type="submit">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

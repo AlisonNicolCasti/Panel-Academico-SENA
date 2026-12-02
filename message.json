@@ -1,0 +1,1516 @@
+{
+"programas": [
+  {
+    "id": "1",
+    "nombre": "Análisis y Desarrollo de Software",
+    "codigo": "ADSO",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "2",
+    "nombre": "Desarrollo de Sistemas de Información",
+    "codigo": "DSI",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "3",
+    "nombre": "Gestión Contable y de Información Financiera",
+    "codigo": "GCIF",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "4",
+    "nombre": "Coordinación de Procesos Logísticos",
+    "codigo": "CPL",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "5",
+    "nombre": "Gestión Agroempresarial",
+    "codigo": "GAE",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "6",
+    "nombre": "Gestión de Redes de Datos",
+    "codigo": "GRD",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "7",
+    "nombre": "Desarrollo Multimedia y Web",
+    "codigo": "DMW",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "8",
+    "nombre": "Asistencia Veterinaria",
+    "codigo": "AV",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "9",
+    "nombre": "Cocina",
+    "codigo": "COC",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "10",
+    "nombre": "Programación de Software",
+    "codigo": "PS",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "11",
+    "nombre": "Asistencia Administrativa",
+    "codigo": "AA",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "12",
+    "nombre": "Construcción de Edificaciones",
+    "codigo": "CE",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "13",
+    "nombre": "Gestión Empresarial",
+    "codigo": "GE",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "14",
+    "nombre": "Gestión del Talento Humano",
+    "codigo": "GTH",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "15",
+    "nombre": "Gestión Administrativa",
+    "codigo": "GA",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "16",
+    "nombre": "Gestión Documental",
+    "codigo": "GD",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "17",
+    "nombre": "Producción Multimedia",
+    "codigo": "PM",
+    "nivel": "Tecnólogo",
+    "duracion": 24,
+    "estado": false
+  },
+  {
+    "id": "18",
+    "nombre": "Animación 3D",
+    "codigo": "A3D",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "19",
+    "nombre": "Automatización Industrial",
+    "codigo": "AI",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "20",
+    "nombre": "Mantenimiento Electromecánico Industrial",
+    "codigo": "MEI",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "21",
+    "nombre": "Procesamiento de Alimentos",
+    "codigo": "PA",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "22",
+    "nombre": "Gestión de Mercados",
+    "codigo": "GM",
+    "nivel": "Tecnólogo",
+    "duracion": 24,
+    "estado": false
+  },
+  {
+    "id": "23",
+    "nombre": "Gestión de la Seguridad y Salud en el Trabajo",
+    "codigo": "GSST",
+    "nivel": "Tecnólogo",
+    "duracion": 27,
+    "estado": true
+  },
+  {
+    "id": "24",
+    "nombre": "Sistemas",
+    "codigo": "SIS",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "25",
+    "nombre": "Contabilización de Operaciones Comerciales y Financieras",
+    "codigo": "COCF",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "26",
+    "nombre": "Instalaciones Eléctricas Residenciales",
+    "codigo": "IER",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "27",
+    "nombre": "Mantenimiento de Equipos de Cómputo",
+    "codigo": "MEC",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "28",
+    "nombre": "Servicios Farmacéuticos",
+    "codigo": "SF",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  },
+  {
+    "id": "29",
+    "nombre": "Panificación",
+    "codigo": "PAN",
+    "nivel": "Técnico",
+    "duracion": 12,
+    "estado": false
+  },
+  {
+    "id": "30",
+    "nombre": "Producción Agropecuaria",
+    "codigo": "PAG",
+    "nivel": "Técnico",
+    "duracion": 15,
+    "estado": true
+  }
+
+  ],
+  "aprendices": [
+  {
+    "id": "1",
+    "documento": "1001234567",
+    "nombres": "Juan David",
+    "apellidos": "Pérez López",
+    "correo": "juan.perez@example.com",
+    "telefono": "3001234567",
+    "fechaNacimiento": "2003-05-15",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "2",
+    "documento": "1002345678",
+    "nombres": "María Fernanda",
+    "apellidos": "Gómez Ruiz",
+    "correo": "maria.gomez@example.com",
+    "telefono": "3109876543",
+    "fechaNacimiento": "2002-08-20",
+    "ciudad": "Pitalito",
+    "estado": "Activo"
+  },
+  {
+    "id": "3",
+    "documento": "1003456789",
+    "nombres": "Andrés Felipe",
+    "apellidos": "Rodríguez Díaz",
+    "correo": "andres.rodriguez@example.com",
+    "telefono": "3204567890",
+    "fechaNacimiento": "2004-01-10",
+    "ciudad": "Neiva",
+    "estado": "Inactivo"
+  },
+  {
+    "id": "4",
+    "documento": "1000000004",
+    "nombres": "Laura Valentina",
+    "apellidos": "Martínez Castro",
+    "correo": "laura.martinez@example.com",
+    "telefono": "3000000004",
+    "fechaNacimiento": "2005-03-12",
+    "ciudad": "Garzón",
+    "estado": "Activo"
+  },
+  {
+    "id": "5",
+    "documento": "1000000005",
+    "nombres": "Santiago",
+    "apellidos": "Ramírez Torres",
+    "correo": "santiago.ramirez@example.com",
+    "telefono": "3000000005",
+    "fechaNacimiento": "2004-07-25",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "6",
+    "documento": "1000000006",
+    "nombres": "Camila Andrea",
+    "apellidos": "Hernández Vargas",
+    "correo": "camila.hernandez@example.com",
+    "telefono": "3000000006",
+    "fechaNacimiento": "2003-11-08",
+    "ciudad": "La Plata",
+    "estado": "Activo"
+  },
+  {
+    "id": "7",
+    "documento": "1000000007",
+    "nombres": "Sebastián",
+    "apellidos": "Morales Rojas",
+    "correo": "sebastian.morales@example.com",
+    "telefono": "3000000007",
+    "fechaNacimiento": "2002-04-17",
+    "ciudad": "Campoalegre",
+    "estado": "Activo"
+  },
+  {
+    "id": "8",
+    "documento": "1000000008",
+    "nombres": "Isabella",
+    "apellidos": "Sánchez Méndez",
+    "correo": "isabella.sanchez@example.com",
+    "telefono": "3000000008",
+    "fechaNacimiento": "2006-09-21",
+    "ciudad": "Rivera",
+    "estado": "Activo"
+  },
+  {
+    "id": "9",
+    "documento": "1000000009",
+    "nombres": "Nicolás",
+    "apellidos": "Ortiz Silva",
+    "correo": "nicolas.ortiz@example.com",
+    "telefono": "3000000009",
+    "fechaNacimiento": "2003-12-04",
+    "ciudad": "Pitalito",
+    "estado": "Inactivo"
+  },
+  {
+    "id": "10",
+    "documento": "1000000010",
+    "nombres": "Valeria",
+    "apellidos": "Jiménez Medina",
+    "correo": "valeria.jimenez@example.com",
+    "telefono": "3000000010",
+    "fechaNacimiento": "2005-06-14",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "11",
+    "documento": "1000000011",
+    "nombres": "Miguel Ángel",
+    "apellidos": "García Muñoz",
+    "correo": "miguel.garcia@example.com",
+    "telefono": "3000000011",
+    "fechaNacimiento": "2001-02-19",
+    "ciudad": "Palermo",
+    "estado": "Activo"
+  },
+  {
+    "id": "12",
+    "documento": "1000000012",
+    "nombres": "Daniela",
+    "apellidos": "Flores Cabrera",
+    "correo": "daniela.flores@example.com",
+    "telefono": "3000000012",
+    "fechaNacimiento": "2004-10-03",
+    "ciudad": "Garzón",
+    "estado": "Activo"
+  },
+  {
+    "id": "13",
+    "documento": "1000000013",
+    "nombres": "Mateo",
+    "apellidos": "Vargas Salazar",
+    "correo": "mateo.vargas@example.com",
+    "telefono": "3000000013",
+    "fechaNacimiento": "2006-01-28",
+    "ciudad": "Aipe",
+    "estado": "Activo"
+  },
+  {
+    "id": "14",
+    "documento": "1000000014",
+    "nombres": "Sofía",
+    "apellidos": "Castillo Romero",
+    "correo": "sofia.castillo@example.com",
+    "telefono": "3000000014",
+    "fechaNacimiento": "2005-08-16",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "15",
+    "documento": "1000000015",
+    "nombres": "David Alejandro",
+    "apellidos": "Rojas Herrera",
+    "correo": "david.rojas@example.com",
+    "telefono": "3000000015",
+    "fechaNacimiento": "2002-05-09",
+    "ciudad": "Gigante",
+    "estado": "Inactivo"
+  },
+  {
+    "id": "16",
+    "documento": "1000000016",
+    "nombres": "Mariana",
+    "apellidos": "López Quintero",
+    "correo": "mariana.lopez@example.com",
+    "telefono": "3000000016",
+    "fechaNacimiento": "2004-03-23",
+    "ciudad": "Timaná",
+    "estado": "Activo"
+  },
+  {
+    "id": "17",
+    "documento": "1000000017",
+    "nombres": "Samuel",
+    "apellidos": "Mendoza Peña",
+    "correo": "samuel.mendoza@example.com",
+    "telefono": "3000000017",
+    "fechaNacimiento": "2005-12-11",
+    "ciudad": "Pitalito",
+    "estado": "Activo"
+  },
+  {
+    "id": "18",
+    "documento": "1000000018",
+    "nombres": "Gabriela",
+    "apellidos": "Díaz Molina",
+    "correo": "gabriela.diaz@example.com",
+    "telefono": "3000000018",
+    "fechaNacimiento": "2003-07-30",
+    "ciudad": "San Agustín",
+    "estado": "Activo"
+  },
+  {
+    "id": "19",
+    "documento": "1000000019",
+    "nombres": "Cristian Andrés",
+    "apellidos": "Torres Cárdenas",
+    "correo": "cristian.torres@example.com",
+    "telefono": "3000000019",
+    "fechaNacimiento": "2001-09-13",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "20",
+    "documento": "1000000020",
+    "nombres": "Natalia",
+    "apellidos": "Ruiz Acosta",
+    "correo": "natalia.ruiz@example.com",
+    "telefono": "3000000020",
+    "fechaNacimiento": "2004-11-26",
+    "ciudad": "La Plata",
+    "estado": "Activo"
+  },
+  {
+    "id": "21",
+    "documento": "1000000021",
+    "nombres": "Felipe",
+    "apellidos": "Gutiérrez León",
+    "correo": "felipe.gutierrez@example.com",
+    "telefono": "3000000021",
+    "fechaNacimiento": "2002-06-18",
+    "ciudad": "Rivera",
+    "estado": "Inactivo"
+  },
+  {
+    "id": "22",
+    "documento": "1000000022",
+    "nombres": "Luciana",
+    "apellidos": "Cortés Aguilar",
+    "correo": "luciana.cortes@example.com",
+    "telefono": "3000000022",
+    "fechaNacimiento": "2006-04-07",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  },
+  {
+    "id": "23",
+    "documento": "1000000023",
+    "nombres": "Julián Esteban",
+    "apellidos": "Suárez Navarro",
+    "correo": "julian.suarez@example.com",
+    "telefono": "3000000023",
+    "fechaNacimiento": "2003-08-24",
+    "ciudad": "Algeciras",
+    "estado": "Activo"
+  },
+  {
+    "id": "24",
+    "documento": "1000000024",
+    "nombres": "Paula Andrea",
+    "apellidos": "Reyes Pardo",
+    "correo": "paula.reyes@example.com",
+    "telefono": "3000000024",
+    "fechaNacimiento": "2005-02-15",
+    "ciudad": "Campoalegre",
+    "estado": "Activo"
+  },
+  {
+    "id": "25",
+    "documento": "1000000025",
+    "nombres": "Diego Fernando",
+    "apellidos": "Álvarez Soto",
+    "correo": "diego.alvarez@example.com",
+    "telefono": "3000000025",
+    "fechaNacimiento": "2000-10-29",
+    "ciudad": "Garzón",
+    "estado": "Activo"
+  },
+  {
+    "id": "26",
+    "documento": "1000000026",
+    "nombres": "Ana María",
+    "apellidos": "Moreno Arias",
+    "correo": "ana.moreno@example.com",
+    "telefono": "3000000026",
+    "fechaNacimiento": "2004-05-06",
+    "ciudad": "Palermo",
+    "estado": "Activo"
+  },
+  {
+    "id": "27",
+    "documento": "1000000027",
+    "nombres": "Daniel",
+    "apellidos": "Velásquez Ospina",
+    "correo": "daniel.velasquez@example.com",
+    "telefono": "3000000027",
+    "fechaNacimiento": "2003-01-22",
+    "ciudad": "Neiva",
+    "estado": "Inactivo"
+  },
+  {
+    "id": "28",
+    "documento": "1000000028",
+    "nombres": "Sara Valentina",
+    "apellidos": "Restrepo Lozano",
+    "correo": "sara.restrepo@example.com",
+    "telefono": "3000000028",
+    "fechaNacimiento": "2006-07-14",
+    "ciudad": "Pitalito",
+    "estado": "Activo"
+  },
+  {
+    "id": "29",
+    "documento": "1000000029",
+    "nombres": "Emmanuel",
+    "apellidos": "Chávez Perdomo",
+    "correo": "emmanuel.chavez@example.com",
+    "telefono": "3000000029",
+    "fechaNacimiento": "2005-09-02",
+    "ciudad": "Villavieja",
+    "estado": "Activo"
+  },
+  {
+    "id": "30",
+    "documento": "1000000030",
+    "nombres": "Alejandra",
+    "apellidos": "Salinas Trujillo",
+    "correo": "alejandra.salinas@example.com",
+    "telefono": "3000000030",
+    "fechaNacimiento": "2004-12-18",
+    "ciudad": "Neiva",
+    "estado": "Activo"
+  }
+],
+  "instructores": [
+  {
+    "id": "1",
+    "documento": "12345678",
+    "nombres": "Carlos",
+    "apellidos": "Ramírez",
+    "correo": "carlos.ramirez@example.com",
+    "especialidad": "Desarrollo de Software",
+    "estado": true
+  },
+  {
+    "id": "2",
+    "documento": "87654321",
+    "nombres": "Laura",
+    "apellidos": "Martínez",
+    "correo": "laura.martinez@example.com",
+    "especialidad": "Bases de Datos",
+    "estado": true
+  },
+  {
+    "id": "3",
+    "documento": "80000003",
+    "nombres": "Jorge Andrés",
+    "apellidos": "Mendoza Vargas",
+    "correo": "jorge.mendoza@example.com",
+    "especialidad": "Contabilidad y Finanzas",
+    "estado": true
+  },
+  {
+    "id": "4",
+    "documento": "80000004",
+    "nombres": "Diana Carolina",
+    "apellidos": "Torres Gómez",
+    "correo": "diana.torres@example.com",
+    "especialidad": "Logística y Transporte",
+    "estado": true
+  },
+  {
+    "id": "5",
+    "documento": "80000005",
+    "nombres": "Ricardo",
+    "apellidos": "Castro Hernández",
+    "correo": "ricardo.castro@example.com",
+    "especialidad": "Gestión Agroempresarial",
+    "estado": true
+  },
+  {
+    "id": "6",
+    "documento": "80000006",
+    "nombres": "Sandra Patricia",
+    "apellidos": "Morales Rojas",
+    "correo": "sandra.morales@example.com",
+    "especialidad": "Redes y Telecomunicaciones",
+    "estado": true
+  },
+  {
+    "id": "7",
+    "documento": "80000007",
+    "nombres": "Alejandro",
+    "apellidos": "Vargas Medina",
+    "correo": "alejandro.vargas@example.com",
+    "especialidad": "Desarrollo Web",
+    "estado": true
+  },
+  {
+    "id": "8",
+    "documento": "80000008",
+    "nombres": "Adriana",
+    "apellidos": "López Silva",
+    "correo": "adriana.lopez@example.com",
+    "especialidad": "Medicina Veterinaria",
+    "estado": true
+  },
+  {
+    "id": "9",
+    "documento": "80000009",
+    "nombres": "Fernando",
+    "apellidos": "García Muñoz",
+    "correo": "fernando.garcia@example.com",
+    "especialidad": "Gastronomía",
+    "estado": false
+  },
+  {
+    "id": "10",
+    "documento": "80000010",
+    "nombres": "Marcela",
+    "apellidos": "Jiménez Duarte",
+    "correo": "marcela.jimenez@example.com",
+    "especialidad": "Programación de Software",
+    "estado": true
+  },
+  {
+    "id": "11",
+    "documento": "80000011",
+    "nombres": "Óscar Javier",
+    "apellidos": "Rodríguez Peña",
+    "correo": "oscar.rodriguez@example.com",
+    "especialidad": "Administración de Empresas",
+    "estado": true
+  },
+  {
+    "id": "12",
+    "documento": "80000012",
+    "nombres": "Claudia Marcela",
+    "apellidos": "Ortiz Cabrera",
+    "correo": "claudia.ortiz@example.com",
+    "especialidad": "Construcción Civil",
+    "estado": true
+  },
+  {
+    "id": "13",
+    "documento": "80000013",
+    "nombres": "Mauricio",
+    "apellidos": "Sánchez Romero",
+    "correo": "mauricio.sanchez@example.com",
+    "especialidad": "Gestión Empresarial",
+    "estado": true
+  },
+  {
+    "id": "14",
+    "documento": "80000014",
+    "nombres": "Patricia Elena",
+    "apellidos": "Ruiz Salazar",
+    "correo": "patricia.ruiz@example.com",
+    "especialidad": "Gestión del Talento Humano",
+    "estado": true
+  },
+  {
+    "id": "15",
+    "documento": "80000015",
+    "nombres": "Hernán Darío",
+    "apellidos": "Quintero Acosta",
+    "correo": "hernan.quintero@example.com",
+    "especialidad": "Gestión Administrativa",
+    "estado": true
+  },
+  {
+    "id": "16",
+    "documento": "80000016",
+    "nombres": "Mónica",
+    "apellidos": "Herrera León",
+    "correo": "monica.herrera@example.com",
+    "especialidad": "Gestión Documental",
+    "estado": false
+  },
+  {
+    "id": "17",
+    "documento": "80000017",
+    "nombres": "Esteban",
+    "apellidos": "Cortés Navarro",
+    "correo": "esteban.cortes@example.com",
+    "especialidad": "Producción Multimedia",
+    "estado": true
+  },
+  {
+    "id": "18",
+    "documento": "80000018",
+    "nombres": "Viviana",
+    "apellidos": "Reyes Pardo",
+    "correo": "viviana.reyes@example.com",
+    "especialidad": "Animación Digital 3D",
+    "estado": true
+  },
+  {
+    "id": "19",
+    "documento": "80000019",
+    "nombres": "Gustavo Adolfo",
+    "apellidos": "Álvarez Soto",
+    "correo": "gustavo.alvarez@example.com",
+    "especialidad": "Automatización Industrial",
+    "estado": true
+  },
+  {
+    "id": "20",
+    "documento": "80000020",
+    "nombres": "Alberto",
+    "apellidos": "Moreno Arias",
+    "correo": "alberto.moreno@example.com",
+    "especialidad": "Mantenimiento Electromecánico",
+    "estado": true
+  },
+  {
+    "id": "21",
+    "documento": "80000021",
+    "nombres": "Luz Marina",
+    "apellidos": "Velásquez Ospina",
+    "correo": "luz.velasquez@example.com",
+    "especialidad": "Procesamiento de Alimentos",
+    "estado": true
+  },
+  {
+    "id": "22",
+    "documento": "80000022",
+    "nombres": "Felipe Andrés",
+    "apellidos": "Restrepo Lozano",
+    "correo": "felipe.restrepo@example.com",
+    "especialidad": "Mercadeo y Ventas",
+    "estado": true
+  },
+  {
+    "id": "23",
+    "documento": "80000023",
+    "nombres": "Carolina",
+    "apellidos": "Chávez Perdomo",
+    "correo": "carolina.chavez@example.com",
+    "especialidad": "Seguridad y Salud en el Trabajo",
+    "estado": true
+  },
+  {
+    "id": "24",
+    "documento": "80000024",
+    "nombres": "Javier Eduardo",
+    "apellidos": "Salinas Trujillo",
+    "correo": "javier.salinas@example.com",
+    "especialidad": "Sistemas Informáticos",
+    "estado": false
+  },
+  {
+    "id": "25",
+    "documento": "80000025",
+    "nombres": "Beatriz",
+    "apellidos": "Gutiérrez Molina",
+    "correo": "beatriz.gutierrez@example.com",
+    "especialidad": "Contabilidad Comercial",
+    "estado": true
+  },
+  {
+    "id": "26",
+    "documento": "80000026",
+    "nombres": "Luis Fernando",
+    "apellidos": "Suárez Cárdenas",
+    "correo": "luis.suarez@example.com",
+    "especialidad": "Instalaciones Eléctricas",
+    "estado": true
+  },
+  {
+    "id": "27",
+    "documento": "80000027",
+    "nombres": "Andrés Mauricio",
+    "apellidos": "Flores Aguilar",
+    "correo": "andres.flores@example.com",
+    "especialidad": "Mantenimiento de Equipos de Cómputo",
+    "estado": true
+  },
+  {
+    "id": "28",
+    "documento": "80000028",
+    "nombres": "Elizabeth",
+    "apellidos": "Díaz Méndez",
+    "correo": "elizabeth.diaz@example.com",
+    "especialidad": "Servicios Farmacéuticos",
+    "estado": true
+  },
+  {
+    "id": "29",
+    "documento": "80000029",
+    "nombres": "Roberto",
+    "apellidos": "Pérez Castillo",
+    "correo": "roberto.perez@example.com",
+    "especialidad": "Panadería y Pastelería",
+    "estado": false
+  },
+  {
+    "id": "30",
+    "documento": "80000030",
+    "nombres": "Gloria Isabel",
+    "apellidos": "Hernández Ramírez",
+    "correo": "gloria.hernandez@example.com",
+    "especialidad": "Producción Agropecuaria",
+    "estado": true
+  }
+],
+ "cursos": [
+  {
+    "id": "1",
+    "nombre": "Fundamentos de Java",
+    "descripcion": "Introducción a la programación orientada a objetos",
+    "horas": 60,
+    "instructorId": 1,
+    "estado": "Disponible"
+  },
+  {
+    "id": "2",
+    "nombre": "Bases de Datos SQL",
+    "descripcion": "Diseño y consultas de bases de datos relacionales",
+    "horas": 48,
+    "instructorId": 2,
+    "estado": "Disponible"
+  },
+  {
+    "id": "3",
+    "nombre": "Desarrollo Web con React",
+    "descripcion": "Desarrollo de interfaces web modernas",
+    "horas": 60,
+    "instructorId": 1,
+    "estado": "Disponible"
+  },
+  {
+    "id": "4",
+    "nombre": "Contabilidad Básica",
+    "descripcion": "Fundamentos contables y registro de operaciones financieras",
+    "horas": 48,
+    "instructorId": 3,
+    "estado": "Disponible"
+  },
+  {
+    "id": "5",
+    "nombre": "Gestión de Inventarios",
+    "descripcion": "Control de inventarios y administración de almacenes",
+    "horas": 40,
+    "instructorId": 4,
+    "estado": "Disponible"
+  },
+  {
+    "id": "6",
+    "nombre": "Emprendimiento Agropecuario",
+    "descripcion": "Formulación y gestión de proyectos productivos agropecuarios",
+    "horas": 60,
+    "instructorId": 5,
+    "estado": "Disponible"
+  },
+  {
+    "id": "7",
+    "nombre": "Fundamentos de Redes",
+    "descripcion": "Configuración y administración básica de redes informáticas",
+    "horas": 60,
+    "instructorId": 6,
+    "estado": "Disponible"
+  },
+  {
+    "id": "8",
+    "nombre": "Desarrollo Web con HTML y CSS",
+    "descripcion": "Creación de sitios web mediante HTML y hojas de estilo CSS",
+    "horas": 48,
+    "instructorId": 7,
+    "estado": "Disponible"
+  },
+  {
+    "id": "9",
+    "nombre": "Cuidado Básico de Animales",
+    "descripcion": "Principios de bienestar animal, alimentación e higiene",
+    "horas": 40,
+    "instructorId": 8,
+    "estado": "Disponible"
+  },
+  {
+    "id": "10",
+    "nombre": "Programación con Python",
+    "descripcion": "Fundamentos de lógica y desarrollo de aplicaciones con Python",
+    "horas": 60,
+    "instructorId": 10,
+    "estado": "Disponible"
+  },
+  {
+    "id": "11",
+    "nombre": "Administración de Empresas",
+    "descripcion": "Principios administrativos y organización empresarial",
+    "horas": 48,
+    "instructorId": 11,
+    "estado": "Disponible"
+  },
+  {
+    "id": "12",
+    "nombre": "Interpretación de Planos",
+    "descripcion": "Lectura e interpretación de planos arquitectónicos y constructivos",
+    "horas": 60,
+    "instructorId": 12,
+    "estado": "Disponible"
+  },
+  {
+    "id": "13",
+    "nombre": "Emprendimiento Empresarial",
+    "descripcion": "Creación de modelos de negocio y planes empresariales",
+    "horas": 40,
+    "instructorId": 13,
+    "estado": "Disponible"
+  },
+  {
+    "id": "14",
+    "nombre": "Selección de Personal",
+    "descripcion": "Procesos de reclutamiento, evaluación y selección de talento humano",
+    "horas": 48,
+    "instructorId": 14,
+    "estado": "Disponible"
+  },
+  {
+    "id": "15",
+    "nombre": "Excel para la Gestión Administrativa",
+    "descripcion": "Manejo de hojas de cálculo para procesos administrativos",
+    "horas": 40,
+    "instructorId": 15,
+    "estado": "Disponible"
+  },
+  {
+    "id": "16",
+    "nombre": "Diseño Gráfico Digital",
+    "descripcion": "Fundamentos de composición visual y creación de recursos gráficos",
+    "horas": 60,
+    "instructorId": 17,
+    "estado": "Disponible"
+  },
+  {
+    "id": "17",
+    "nombre": "Modelado y Animación 3D",
+    "descripcion": "Creación de modelos tridimensionales y animaciones digitales",
+    "horas": 80,
+    "instructorId": 18,
+    "estado": "Disponible"
+  },
+  {
+    "id": "18",
+    "nombre": "Automatización con PLC",
+    "descripcion": "Programación básica de controladores lógicos programables",
+    "horas": 80,
+    "instructorId": 19,
+    "estado": "Disponible"
+  },
+  {
+    "id": "19",
+    "nombre": "Mantenimiento Industrial Preventivo",
+    "descripcion": "Inspección y mantenimiento preventivo de maquinaria industrial",
+    "horas": 60,
+    "instructorId": 20,
+    "estado": "Disponible"
+  },
+  {
+    "id": "20",
+    "nombre": "Manipulación de Alimentos",
+    "descripcion": "Buenas prácticas de higiene, conservación y seguridad alimentaria",
+    "horas": 40,
+    "instructorId": 21,
+    "estado": "Disponible"
+  },
+  {
+    "id": "21",
+    "nombre": "Marketing Digital",
+    "descripcion": "Estrategias de posicionamiento comercial y publicidad digital",
+    "horas": 48,
+    "instructorId": 22,
+    "estado": "Disponible"
+  },
+  {
+    "id": "22",
+    "nombre": "Seguridad y Salud en el Trabajo",
+    "descripcion": "Identificación de riesgos laborales y prevención de accidentes",
+    "horas": 50,
+    "instructorId": 23,
+    "estado": "Disponible"
+  },
+  {
+    "id": "23",
+    "nombre": "Contabilidad Comercial",
+    "descripcion": "Registro y clasificación de operaciones comerciales y financieras",
+    "horas": 48,
+    "instructorId": 25,
+    "estado": "Disponible"
+  },
+  {
+    "id": "24",
+    "nombre": "Instalaciones Eléctricas Básicas",
+    "descripcion": "Principios de electricidad e instalaciones eléctricas residenciales",
+    "horas": 60,
+    "instructorId": 26,
+    "estado": "Disponible"
+  },
+  {
+    "id": "25",
+    "nombre": "Mantenimiento de Computadores",
+    "descripcion": "Diagnóstico y mantenimiento preventivo y correctivo de computadores",
+    "horas": 60,
+    "instructorId": 27,
+    "estado": "Disponible"
+  },
+  {
+    "id": "26",
+    "nombre": "Fundamentos de Servicios Farmacéuticos",
+    "descripcion": "Almacenamiento, conservación y gestión de productos farmacéuticos",
+    "horas": 48,
+    "instructorId": 28,
+    "estado": "Disponible"
+  },
+  {
+    "id": "27",
+    "nombre": "Buenas Prácticas Agrícolas",
+    "descripcion": "Implementación de prácticas sostenibles en la producción agrícola",
+    "horas": 60,
+    "instructorId": 30,
+    "estado": "Disponible"
+  },
+  {
+    "id": "28",
+    "nombre": "Desarrollo de API REST",
+    "descripcion": "Diseño e implementación de servicios web mediante Node.js",
+    "horas": 60,
+    "instructorId": 1,
+    "estado": "Disponible"
+  },
+  {
+    "id": "29",
+    "nombre": "Administración de Bases de Datos",
+    "descripcion": "Gestión, seguridad y optimización de bases de datos relacionales",
+    "horas": 80,
+    "instructorId": 2,
+    "estado": "Disponible"
+  },
+  {
+    "id": "30",
+    "nombre": "Fundamentos de Ciberseguridad",
+    "descripcion": "Protección de sistemas informáticos y prevención de amenazas digitales",
+    "horas": 48,
+    "instructorId": 6,
+    "estado": "Disponible"
+  }
+],
+  "matriculas": [
+  {
+    "id": "1",
+    "aprendizId": 1,
+    "cursoId": 1,
+    "fechaMatricula": "2026-11-01",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "2",
+    "aprendizId": 1,
+    "cursoId": 2,
+    "fechaMatricula": "2026-11-02",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "3",
+    "aprendizId": 2,
+    "cursoId": 1,
+    "fechaMatricula": "2026-11-03",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "4",
+    "aprendizId": 3,
+    "cursoId": 3,
+    "fechaMatricula": "2026-11-04",
+    "estado": "Retirado"
+  },
+  {
+    "id": "5",
+    "aprendizId": 4,
+    "cursoId": 4,
+    "fechaMatricula": "2026-11-01",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "6",
+    "aprendizId": 5,
+    "cursoId": 5,
+    "fechaMatricula": "2026-11-02",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "7",
+    "aprendizId": 6,
+    "cursoId": 6,
+    "fechaMatricula": "2026-11-03",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "8",
+    "aprendizId": 7,
+    "cursoId": 7,
+    "fechaMatricula": "2026-11-04",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "9",
+    "aprendizId": 8,
+    "cursoId": 8,
+    "fechaMatricula": "2026-11-05",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "10",
+    "aprendizId": 9,
+    "cursoId": 9,
+    "fechaMatricula": "2026-11-01",
+    "estado": "Retirado"
+  },
+  {
+    "id": "11",
+    "aprendizId": 10,
+    "cursoId": 10,
+    "fechaMatricula": "2026-11-06",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "12",
+    "aprendizId": 11,
+    "cursoId": 11,
+    "fechaMatricula": "2026-11-07",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "13",
+    "aprendizId": 12,
+    "cursoId": 12,
+    "fechaMatricula": "2026-11-08",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "14",
+    "aprendizId": 13,
+    "cursoId": 13,
+    "fechaMatricula": "2026-11-09",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "15",
+    "aprendizId": 14,
+    "cursoId": 14,
+    "fechaMatricula": "2026-11-10",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "16",
+    "aprendizId": 15,
+    "cursoId": 15,
+    "fechaMatricula": "2026-11-02",
+    "estado": "Retirado"
+  },
+  {
+    "id": "17",
+    "aprendizId": 16,
+    "cursoId": 16,
+    "fechaMatricula": "2026-11-03",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "18",
+    "aprendizId": 17,
+    "cursoId": 17,
+    "fechaMatricula": "2026-11-04",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "19",
+    "aprendizId": 18,
+    "cursoId": 18,
+    "fechaMatricula": "2026-11-05",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "20",
+    "aprendizId": 19,
+    "cursoId": 19,
+    "fechaMatricula": "2026-11-06",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "21",
+    "aprendizId": 20,
+    "cursoId": 20,
+    "fechaMatricula": "2026-11-07",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "22",
+    "aprendizId": 21,
+    "cursoId": 21,
+    "fechaMatricula": "2026-11-03",
+    "estado": "Retirado"
+  },
+  {
+    "id": "23",
+    "aprendizId": 22,
+    "cursoId": 22,
+    "fechaMatricula": "2026-11-08",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "24",
+    "aprendizId": 23,
+    "cursoId": 23,
+    "fechaMatricula": "2026-11-09",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "25",
+    "aprendizId": 24,
+    "cursoId": 24,
+    "fechaMatricula": "2026-11-10",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "26",
+    "aprendizId": 25,
+    "cursoId": 25,
+    "fechaMatricula": "2026-11-11",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "27",
+    "aprendizId": 26,
+    "cursoId": 26,
+    "fechaMatricula": "2026-11-12",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "28",
+    "aprendizId": 27,
+    "cursoId": 27,
+    "fechaMatricula": "2026-11-04",
+    "estado": "Retirado"
+  },
+  {
+    "id": "29",
+    "aprendizId": 28,
+    "cursoId": 28,
+    "fechaMatricula": "2026-11-13",
+    "estado": "Matriculado"
+  },
+  {
+    "id": "30",
+    "aprendizId": 29,
+    "cursoId": 29,
+    "fechaMatricula": "2026-11-14",
+    "estado": "Matriculado"
+  }
+],
+  "calificaciones": [
+  {
+    "id": "1",
+    "matriculaId": 1,
+    "nota": 4.5,
+    "observacion": "Excelente desempeño",
+    "fecha": "2026-11-15"
+  },
+  {
+    "id": "2",
+    "matriculaId": 2,
+    "nota": 3.8,
+    "observacion": "Buen desempeño",
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "3",
+    "matriculaId": 3,
+    "nota": 2.5,
+    "observacion": "Requiere refuerzo",
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "4",
+    "matriculaId": 5,
+    "nota": 4.7,
+    "observacion": "Demuestra dominio de los conceptos contables",
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "5",
+    "matriculaId": 6,
+    "nota": 4.2,
+    "observacion": "Buen manejo de los procesos de inventario",
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "6",
+    "matriculaId": 7,
+    "nota": 3.6,
+    "observacion": "Cumple con los objetivos de aprendizaje",
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "7",
+    "matriculaId": 8,
+    "nota": 4.8,
+    "observacion": "Excelente configuración de redes informáticas",
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "8",
+    "matriculaId": 9,
+    "nota": 5.0,
+    "observacion": "Excelente desarrollo de las actividades prácticas",
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "9",
+    "matriculaId": 11,
+    "nota": 4.6,
+    "observacion": "Buen dominio de la lógica de programación",
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "10",
+    "matriculaId": 12,
+    "nota": 3.9,
+    "observacion": "Adecuada comprensión de los procesos administrativos",
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "11",
+    "matriculaId": 13,
+    "nota": 2.8,
+    "observacion": "Debe mejorar la interpretación de planos",
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "12",
+    "matriculaId": 14,
+    "nota": 4.4,
+    "observacion": "Presenta una propuesta empresarial bien estructurada",
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "13",
+    "matriculaId": 15,
+    "nota": 4.1,
+    "observacion": "Buen manejo de los procesos de selección",
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "14",
+    "matriculaId": 17,
+    "nota": 4.9,
+    "observacion": "Excelente creatividad y composición visual",
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "15",
+    "matriculaId": 18,
+    "nota": 4.3,
+    "observacion": "Buen manejo de herramientas de modelado 3D",
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "16",
+    "matriculaId": 19,
+    "nota": 3.2,
+    "observacion": "Debe fortalecer los conocimientos de automatización",
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "17",
+    "matriculaId": 20,
+    "nota": 4.5,
+    "observacion": "Aplica correctamente los procedimientos de mantenimiento",
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "18",
+    "matriculaId": 21,
+    "nota": 4.8,
+    "observacion": "Excelente aplicación de las normas de higiene",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "19",
+    "matriculaId": 23,
+    "nota": 4.6,
+    "observacion": "Identifica correctamente los riesgos laborales",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "20",
+    "matriculaId": 24,
+    "nota": 3.7,
+    "observacion": "Buen desempeño en los ejercicios contables",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "21",
+    "matriculaId": 25,
+    "nota": 2.9,
+    "observacion": "Requiere acompañamiento en las actividades prácticas",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "22",
+    "matriculaId": 26,
+    "nota": 4.7,
+    "observacion": "Excelente diagnóstico de equipos informáticos",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "23",
+    "matriculaId": 27,
+    "nota": 4.2,
+    "observacion": "Cumple con los procedimientos de almacenamiento",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "24",
+    "matriculaId": 29,
+    "nota": 5.0,
+    "observacion": "Excelente implementación de servicios API REST",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "25",
+    "matriculaId": 30,
+    "nota": 4.4,
+    "observacion": "Buen dominio de la administración de bases de datos",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "26",
+    "matriculaId": 1,
+    "nota": 4.8,
+    "observacion": "Segunda evaluación: excelente aplicación de programación orientada a objetos",
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "27",
+    "matriculaId": 2,
+    "nota": 4.2,
+    "observacion": "Segunda evaluación: mejora en la elaboración de consultas SQL",
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "28",
+    "matriculaId": 3,
+    "nota": 3.5,
+    "observacion": "Evaluación de recuperación: presenta avances significativos",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "29",
+    "matriculaId": 11,
+    "nota": 4.9,
+    "observacion": "Segunda evaluación: excelente desarrollo del proyecto en Python",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "30",
+    "matriculaId": 29,
+    "nota": 4.8,
+    "observacion": "Evaluación final: implementación correcta de servicios web",
+    "fecha": "2026-12-01"
+  }
+],
+  "$schema": "./node_modules/json-server/schema.json"
+}
